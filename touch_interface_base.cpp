@@ -1147,6 +1147,8 @@ void TouchInterfaceBase::keyboardKeyPressed(uint32_t key)
     // SDL3's keymap has the shifted layer ('_' is Shift + minus); press Shift for engines that build text from keys (Far Cry).
     SDL_Keymod keyMod = SDL_KMOD_NONE;
     SDL_Scancode sc = SDL_GetScancodeFromKey(key, &keyMod);
+    // The default keymap finds '#' on the ISO non-US hash key first; send the US Shift+3 instead.
+    if(sc == SDL_SCANCODE_NONUSHASH) sc = SDL_SCANCODE_UNKNOWN;
     bool needShift = upperCase || (keyMod & SDL_KMOD_SHIFT);
     if(sc == SDL_SCANCODE_UNKNOWN)
     {
