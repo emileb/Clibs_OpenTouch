@@ -238,6 +238,12 @@
 #define PORT_ACT_JK_FORCE_DESTRUCTION 242
 #define PORT_ACT_JK_FORCE_DEADLYSIGHT 243
 
+//Blood II (OpenBlood2)
+#define PORT_ACT_B2_EYE           250
+#define PORT_ACT_B2_DETONATE      251
+#define PORT_ACT_B2_DROP_WEAPON   252
+#define PORT_ACT_B2_TURN_AROUND   253
+
 
 #define PORT_ACT_MENU_UP                  0x200 //512
 #define PORT_ACT_MENU_DOWN                0x201 //513
